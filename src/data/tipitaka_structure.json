@@ -1,0 +1,113 @@
+{
+    "pitakas": [
+        {
+            "id": "vinaya",
+            "name": "Vinaya Pitaka",
+            "paliName": "Vinayapiṭaka",
+            "description": "The Basket of Discipline - Rules for monastics.",
+            "nikayas": [
+                {
+                    "id": "parajika",
+                    "name": "Pārājika Pāḷi",
+                    "paliName": "Pārājikapāḷi"
+                },
+                {
+                    "id": "pacittiya",
+                    "name": "Pācittiya Pāḷi",
+                    "paliName": "Pācittiyapāḷi"
+                },
+                {
+                    "id": "mahavagga",
+                    "name": "Mahāvagga Pāḷi",
+                    "paliName": "Mahāvaggapāḷi"
+                },
+                {
+                    "id": "cullavagga",
+                    "name": "Cūḷavagga Pāḷi",
+                    "paliName": "Cūḷavaggapāḷi"
+                },
+                {
+                    "id": "parivara",
+                    "name": "Parivāra Pāḷi",
+                    "paliName": "Parivārapāḷi"
+                }
+            ]
+        },
+        {
+            "id": "sutta",
+            "name": "Sutta Pitaka",
+            "paliName": "Suttapiṭaka",
+            "description": "The Basket of Discourses - Teachings of the Buddha.",
+            "nikayas": [
+                {
+                    "id": "digha",
+                    "name": "Dīgha Nikāya",
+                    "paliName": "Dīghanikāya"
+                },
+                {
+                    "id": "majjhima",
+                    "name": "Majjhima Nikāya",
+                    "paliName": "Majjhimanikāya"
+                },
+                {
+                    "id": "samyutta",
+                    "name": "Saṃyutta Nikāya",
+                    "paliName": "Saṃyuttanikāya"
+                },
+                {
+                    "id": "anguttara",
+                    "name": "Aṅguttara Nikāya",
+                    "paliName": "Aṅguttaranikāya"
+                },
+                {
+                    "id": "khuddaka",
+                    "name": "Khuddaka Nikāya",
+                    "paliName": "Khuddakanikāya"
+                }
+            ]
+        },
+        {
+            "id": "abhidhamma",
+            "name": "Abhidhamma Pitaka",
+            "paliName": "Abhidhammapiṭaka",
+            "description": "The Basket of Higher Doctrine - Philosophical analysis.",
+            "nikayas": [
+                {
+                    "id": "dhammasangani",
+                    "name": "Dhammasaṅgaṇī",
+                    "paliName": "Dhammasaṅgaṇī"
+                },
+                {
+                    "id": "vibhanga",
+                    "name": "Vibhaṅga",
+                    "paliName": "Vibhaṅga"
+                },
+                {
+                    "id": "dhatukatha",
+                    "name": "Dhātukathā",
+                    "paliName": "Dhātukathā"
+                },
+                {
+                    "id": "puggalapannatti",
+                    "name": "Puggalapaññatti",
+                    "paliName": "Puggalapaññatti"
+                },
+                {
+                    "id": "kathavatthu",
+                    "name": "Kathāvatthu",
+                    "paliName": "Kathāvatthu"
+                },
+                {
+                    "id": "yamaka",
+                    "name": "Yamaka",
+                    "paliName": "Yamaka"
+                },
+                {
+                    "id": "patthana",
+                    "name": "Paṭṭhāna",
+                    "paliName": "Paṭṭhāna"
+                }
+            ]
+        }
+    ]
+}
